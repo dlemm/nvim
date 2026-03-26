@@ -72,6 +72,7 @@ return {
 			vim.fn.sign_define(hl, { text = icon, texthl = hl, numhl = "" })
 		end
 
+		vim.lsp.inlay_hint.enable(true)
 		-- Diagnostic Konfiguration
 		vim.diagnostic.config({
 			virtual_text = {
