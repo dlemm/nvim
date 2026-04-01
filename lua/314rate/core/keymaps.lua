@@ -19,6 +19,9 @@ keymap.set("n", "x", '"_x')
 -- Select complete file
 keymap.set("n", "<leader>a", "gg0vGg_", { desc = "Select all text including last word" })
 
+-- Undotree
+keymap.set("n", "<leader>u", "<cmd>undotree.open<CR>", { desc = "Open undo-tree" })
+
 ---------------------
 -- FzfLua Keymaps  --
 ---------------------
@@ -83,5 +86,5 @@ keymap.set(
 keymap.set("n", "K", "<cmd>Lspsaga hover_doc<CR>", { desc = "Hover documentation", silent = true })
 
 vim.keymap.set("n", "<leader>th", function()
-  vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
+	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
 end, { desc = "Toggle Inlay Hints" })
