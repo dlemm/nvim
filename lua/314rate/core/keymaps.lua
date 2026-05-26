@@ -22,6 +22,11 @@ keymap("n", "<leader>a", "gg0vGg_", { desc = "Select all text including last wor
 -- Undotree
 keymap("n", "<leader>u", "<cmd>undotree.open<CR>", { desc = "Open undo-tree" })
 
+-- Save file
+keymap("n", "<leader>w", ":w<CR>", { desc = "Save file" })
+-- Close nvim
+keymap("n", "<leader>q", ":wq<CR>", { desc = "Save file and close (nvim)" })
+
 ---------------------
 -- FzfLua Keymaps  --
 ---------------------
@@ -55,7 +60,7 @@ keymap("n", "<leader>bp", ":bp<CR>", { desc = "Switch to previous buffer" })
 keymap("n", "<leader>gs", "<cmd>Git<CR>", { desc = "Git status" })
 
 -- Diffs & History
-keymap("n", "<leader>gd", "<cmd>DiffviewOpen<cr>", { desc = "Diff: Working tree" })
+keymap("n", "<leader>gD", "<cmd>DiffviewOpen<cr>", { desc = "Diff: Working tree" })
 keymap("n", "<leader>gh", "<cmd>DiffviewFileHistory %<cr>", { desc = "Diff: File history" })
 keymap("n", "<leader>gH", "<cmd>DiffviewFileHistory<cr>", { desc = "Diff: Repo history" })
 keymap("n", "<leader>gq", "<cmd>DiffviewClose<cr>", { desc = "Diff: Close" })
