@@ -1,3 +1,2 @@
-require("314rate.core")
-require("314rate.lazy")
-vim.cmd("colorscheme tokyonight")
+-- bootstrap lazy.nvim, LazyVim and your plugins
+require("config.lazy")
