@@ -94,3 +94,6 @@ keymap("n", "K", "<cmd>Lspsaga hover_doc<CR>", { desc = "Hover documentation", s
 keymap("n", "<leader>th", function()
 	vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
 end, { desc = "Toggle Inlay Hints" })
+
+keymap("n", "<leader>cd", "<cmd>CloakDisable<cr>", { desc = "Disable Cloak" })
+keymap("n", "<leader>ce", "<cmd>CloakEnable<cr>", { desc = "Enable Cloak" })
